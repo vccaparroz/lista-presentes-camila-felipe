@@ -23,13 +23,16 @@ exports.handler = async (event) => {
     return { statusCode: 400, body: JSON.stringify({ error: "missing_fields" }) };
   }
 
-  const store = getStore({ name: STORE_NAME, consistency: "strong" });
+  const store = getStore(STORE_NAME);
 
+  // onlyIfNew faz a checagem e a gravação de forma atômica no servidor do Netlify,
+  // então não existe janela de corrida entre "ler" e "gravar" mesmo com várias
+  // pessoas clicando ao mesmo tempo no mesmo presente.
   const record = { name, store: store_, reservedAt: new Date().toISOString() };
   const { modified } = await store.setJSON(id, record, { onlyIfNew: true });
 
   if (!modified) {
-    const existing = await store.get(id, { type: "json", consistency: "strong" });
+    const existing = await store.get(id, { type: "json" });
     return {
       statusCode: 409,
       headers: { "Content-Type": "application/json" },

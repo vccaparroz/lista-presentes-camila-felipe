@@ -30,7 +30,7 @@ exports.handler = async (event) => {
     return { statusCode: 401, body: JSON.stringify({ error: "wrong_password" }) };
   }
 
-  const store = getStore({ name: STORE_NAME, consistency: "strong" });
+  const store = getStore(STORE_NAME);
   await store.delete(id);
 
   return { statusCode: 200, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ok: true }) };
