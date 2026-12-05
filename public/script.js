@@ -13,6 +13,32 @@ const filtersEl = document.getElementById("filters");
 const statusBar = document.getElementById("statusBar");
 const toast = document.getElementById("toast");
 
+/* ---------- Hero parallax ---------- */
+(function setupHeroParallax() {
+  const photo = document.getElementById("heroPhoto");
+  const hero = document.querySelector(".hero");
+  if (!photo || !hero) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  let ticking = false;
+  function update() {
+    const progress = Math.min(1, Math.max(0, window.scrollY / hero.offsetHeight));
+    photo.style.transform = `translate3d(0, ${progress * 60}px, 0)`;
+    hero.style.opacity = String(1 - progress * 0.35);
+    ticking = false;
+  }
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (!ticking) {
+        requestAnimationFrame(update);
+        ticking = true;
+      }
+    },
+    { passive: true }
+  );
+})();
+
 function money(v) {
   return v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
 }
