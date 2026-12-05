@@ -96,6 +96,65 @@
     ]
   },
   {
+    "id": "jogo-toalhas-banho",
+    "name": "Jogo de Toalhas de Banho",
+    "icon": "🛁",
+    "category": "Banheiro",
+    "description": "Pra deixar o banheiro novo com a nossa cara desde o primeiro dia.",
+    "stores": [
+      { "label": "Amazon", "url": "https://www.amazon.com.br/Toalhas-Buddemeyer-Florentina-Banho-pe%C3%A7as/dp/B08FK58K8P", "price": 229.90 },
+      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/kit-4-toalhas-wave-02-banho-e-02-rosto-100-algodao-450g-m2-felpuda-macia-e-absorvente-linha-hotel-bella-primavera/p/cfecg60c6g/cm/joto/", "price": 157.90 },
+      { "label": "Mercado Livre", "url": "https://www.mercadolivre.com.br/jogo-de-toalhas-banho-4pc-100-algodao-softmax-imperial-karsten-azul/p/MLB58622998", "price": 179.90 }
+    ]
+  },
+  {
+    "id": "edredom-casal",
+    "name": "Edredom Casal/Queen",
+    "icon": "🛌",
+    "category": "Quarto",
+    "description": "Pra render noites quentinhas, já como marido e mulher.",
+    "stores": [
+      { "label": "Amazon", "url": "https://www.amazon.com.br/dp/B0H34C19HY", "price": 174.11 },
+      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/edredom-cama-casal-queen-algodao-estampa-jornal-wellus-enxovais/p/khj2j5gk88/cm/cedt/", "price": 199.90 },
+      { "label": "Mercado Livre", "url": "https://produto.mercadolivre.com.br/MLB-4438731030-edredom-queen-dupla-face-malha-gel-com-porta-travesseiros-_JM", "price": 167.81 }
+    ]
+  },
+  {
+    "id": "tapete-sala",
+    "name": "Tapete para Sala",
+    "icon": "🧶",
+    "category": "Casa",
+    "description": "Pra dar as boas-vindas em casa com mais conforto.",
+    "stores": [
+      { "label": "Amazon", "url": "https://www.amazon.com.br/Moderno-Retangular-Abstrato-Interior-Quadriculado/dp/B0FRH945HJ", "price": 118.90 },
+      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/tapete-para-sala-quarto-200x150-facil-limpeza-novo-design-tapetes-universo/p/ef9h4ehf40/cm/ctsl/", "price": 139.00 },
+      { "label": "Mercado Livre", "url": "https://produto.mercadolivre.com.br/MLB-4134006343-tapete-jacquard-lavavel-200x150-para-sala-quarto-escritorio-_JM", "price": 90.87 }
+    ]
+  },
+  {
+    "id": "utensilios-madeira",
+    "name": "Jogo de Utensílios de Madeira",
+    "icon": "🥄",
+    "category": "Cozinha",
+    "description": "Pra organizar a bancada e cozinhar juntos com mais praticidade.",
+    "stores": [
+      { "label": "Amazon", "url": "https://www.amazon.com.br/dp/B0HMNSNSXN", "price": 53.33 },
+      { "label": "Mercado Livre", "url": "https://www.mercadolivre.com.br/kit-de-utensilios-de-cozinha-com-12-pecas-em-silicone-cabo-madeira-cor-preto/p/MLB36109293", "price": 29.99 }
+    ]
+  },
+  {
+    "id": "jogo-xicaras",
+    "name": "Jogo de Xícaras de Café",
+    "icon": "☕",
+    "category": "Cozinha",
+    "description": "Pra aquele cafezinho da tarde, a dois.",
+    "stores": [
+      { "label": "Amazon", "url": "https://www.amazon.com.br/dp/B0H6KBKFCQ", "price": 69.90 },
+      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/kit-jogo-de-06-xicaras-de-cafe-classica-80ml-hauskraft/p/ff85k0k5df/ud/udcc/", "price": 42.90 },
+      { "label": "Mercado Livre", "url": "https://www.mercadolivre.com.br/jogo-de-xicaras-de-porcelana-com-design-floral-para-cafe-e-cha-6-pecas/p/MLB56953967", "price": 52.92 }
+    ]
+  },
+  {
     "id": "cota-lua-de-mel",
     "name": "Cota para a Lua de Mel",
     "icon": "✈️",
