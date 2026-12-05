@@ -1,0 +1,9 @@
+{
+  "name": "lista-presentes-felipe-camila",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Lista de presentes de casamento com reserva em tempo real",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}

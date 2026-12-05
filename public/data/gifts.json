@@ -1,0 +1,100 @@
+[
+  {
+    "id": "jogo-jantar",
+    "name": "Jogo de Jantar Porcelana 20 peças",
+    "icon": "🍽️",
+    "category": "Cozinha",
+    "description": "Pra receber a família nos domingos — e pra brilhar depois da pool party, quando todo mundo já estiver seco.",
+    "stores": [
+      { "label": "Amazon", "url": "https://www.amazon.com.br/Aparelho-Jantar-Tramontina-Ingrid-Porcelana/dp/B0BV8PGF8P", "price": 183.45 },
+      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/aparelho-de-jantar-20-pecas-tramontina-redondo-porcelana-branco-e-marrom-mare/p/238371200/ud/apja/", "price": 237.41 }
+    ]
+  },
+  {
+    "id": "kit-toalhas-piscina",
+    "name": "Kit de Toalhas de Piscina (4 un.)",
+    "icon": "🏊",
+    "category": "Pool Party",
+    "description": "Combinando com o tema da festa — pra ninguém trocar a toalha com a do cunhado.",
+    "stores": [
+      { "label": "Amazon", "url": "https://www.amazon.com.br/Toalhas-Gigante-Absor%C3%A7%C3%A3o-Sublime-75x150cm/dp/B0B2F6LD91", "price": 99.99 },
+      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/kit-4-toalhas-de-banho-algodao-premium-500g-m2-toalhas-macias-alta-absorcao-extra-macias-e-felpudas-sarah-enxovais/p/ekb9f1kd22/cm/ctbh/", "price": 145.85 }
+    ]
+  },
+  {
+    "id": "kit-churrasco",
+    "name": "Kit Churrasco Completo + Fatiador",
+    "icon": "🔥",
+    "category": "Área Gourmet",
+    "description": "Pra deixar o Felipe oficialmente no comando da churrasqueira pro resto da vida.",
+    "stores": [
+      { "label": "Amazon", "url": "https://www.amazon.com.br/dp/B0HC356KM6", "price": 283.17 },
+      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/kit-para-churrasco-com-6-pecas-e-maleta-nlkbc01-cx-065-strom/p/kej0g8bfh2/ud/cjxu/", "price": 472.05 }
+    ]
+  },
+  {
+    "id": "airfryer",
+    "name": "Air Fryer 2 Cestas 9L",
+    "icon": "🍟",
+    "category": "Cozinha",
+    "description": "Porque batata frita de pool party também pode ser saudável (mentira, mas tudo bem).",
+    "stores": [
+      { "label": "Amazon", "url": "https://www.amazon.com.br/dp/B0CKBZ54BK", "price": 697.00 },
+      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/fritadeira-air-fryer-philco-10l-cesto-dual-zone-2000w-paf10a-127v/p/jg3hkf1d65/ep/efso/", "price": 723.35 }
+    ]
+  },
+  {
+    "id": "jogo-panelas",
+    "name": "Jogo de Panelas Antiaderente",
+    "icon": "🍳",
+    "category": "Cozinha",
+    "description": "Pra fazer aquele arroz com feijão de domingo com o estilo que o casamento merece.",
+    "stores": [
+      { "label": "Amazon", "url": "https://www.amazon.com.br/Tramontina-Alum%C3%ADnio-Revestimento-Antiaderente-Starflon/dp/B0CDR1SKHR", "price": 348.99 },
+      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/jogo-de-panelas-tramontina-turim-antiaderente-10-pecas/p/dekb0ah5k5/ud/cjpn/", "price": 282.90 }
+    ]
+  },
+  {
+    "id": "caixa-som-bluetooth",
+    "name": "Caixa de Som Bluetooth à Prova d'Água",
+    "icon": "🔊",
+    "category": "Pool Party",
+    "description": "Pra música não parar nem na beira da piscina — e nem debaixo d'água, com sorte.",
+    "stores": [
+      { "label": "Amazon", "url": "https://www.amazon.com.br/Caixa-Bluetooth-JBL-Flip-Preta/dp/B09V7WS4PP", "price": 759.05 },
+      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/alto-falante-portatil-a-prova-dagua-flip6-preto-mg/p/cbjfhf19gh/au/esaf", "price": 799.99 }
+    ]
+  },
+  {
+    "id": "jogo-tacas-vinho",
+    "name": "Jogo de Taças para Vinho",
+    "icon": "🍷",
+    "category": "Área Gourmet",
+    "description": "Pra brindar com estilo depois da pool party, já em modo casados oficiais.",
+    "stores": [
+      { "label": "Amazon", "url": "https://www.amazon.com.br/Ta%C3%A7as-Bordeaux-Gastro-Cristal-Bohemia/dp/B07KDBZ8HF", "price": 123.40 },
+      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/kit-6-tacas-vinho-tinto-bordeaux-cristal-titanium-580ml-bohemia-crystal-bohemia/p/bd59949bj7/ud/tavi/", "price": 104.78 }
+    ]
+  },
+  {
+    "id": "jogo-cama-queen",
+    "name": "Jogo de Cama Casal Queen 200 fios",
+    "icon": "🛏️",
+    "category": "Casa",
+    "description": "Pra dormir tão bem quanto a festa foi boa — noites de casados merecem um colchão à altura.",
+    "stores": [
+      { "label": "Amazon", "url": "https://www.amazon.com.br/dp/B0HLN4CZ5J", "price": 360.90 },
+      { "label": "Karsten (loja oficial)", "url": "https://www.karsten.com.br/jogo-de-cama-queen-200-fios-100-algodao-tom-rose-3556281/p", "price": 436.99 }
+    ]
+  },
+  {
+    "id": "cota-lua-de-mel",
+    "name": "Cota para a Lua de Mel",
+    "icon": "✈️",
+    "category": "Lua de Mel",
+    "description": "Ajude Felipe & Camila a fugirem um pouquinho depois de tanta emoção. Qualquer valor é bem-vindo.",
+    "stores": [
+      { "label": "Contribuição via Pix (combinar com os noivos)", "url": "#", "price": 100.0 }
+    ]
+  }
+]
