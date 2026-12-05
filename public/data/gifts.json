@@ -7,7 +7,8 @@
     "description": "Pra receber a família nos domingos — e pra brilhar depois da pool party, quando todo mundo já estiver seco.",
     "stores": [
       { "label": "Amazon", "url": "https://www.amazon.com.br/Aparelho-Jantar-Tramontina-Ingrid-Porcelana/dp/B0BV8PGF8P", "price": 183.45 },
-      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/aparelho-de-jantar-20-pecas-tramontina-redondo-porcelana-branco-e-marrom-mare/p/238371200/ud/apja/", "price": 237.41 }
+      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/aparelho-de-jantar-20-pecas-tramontina-redondo-porcelana-branco-e-marrom-mare/p/238371200/ud/apja/", "price": 237.41 },
+      { "label": "Mercado Livre", "url": "https://www.mercadolivre.com.br/aparelho-de-jantar-tramontina-griz-porcelana-decorada-20-pecas/p/MLB51971636", "price": 197.58 }
     ]
   },
   {
@@ -18,7 +19,8 @@
     "description": "Combinando com o tema da festa — pra ninguém trocar a toalha com a do cunhado.",
     "stores": [
       { "label": "Amazon", "url": "https://www.amazon.com.br/Toalhas-Gigante-Absor%C3%A7%C3%A3o-Sublime-75x150cm/dp/B0B2F6LD91", "price": 99.99 },
-      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/kit-4-toalhas-de-banho-algodao-premium-500g-m2-toalhas-macias-alta-absorcao-extra-macias-e-felpudas-sarah-enxovais/p/ekb9f1kd22/cm/ctbh/", "price": 145.85 }
+      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/kit-4-toalhas-de-banho-algodao-premium-500g-m2-toalhas-macias-alta-absorcao-extra-macias-e-felpudas-sarah-enxovais/p/ekb9f1kd22/cm/ctbh/", "price": 145.85 },
+      { "label": "Mercado Livre", "url": "https://www.mercadolivre.com.br/kit-4-toalhas-banho-teka-comfor-algodao-felpuda-70x140cm/up/MLBU3862780357", "price": 175.77 }
     ]
   },
   {
@@ -29,7 +31,8 @@
     "description": "Pra deixar o Felipe oficialmente no comando da churrasqueira pro resto da vida.",
     "stores": [
       { "label": "Amazon", "url": "https://www.amazon.com.br/dp/B0HC356KM6", "price": 283.17 },
-      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/kit-para-churrasco-com-6-pecas-e-maleta-nlkbc01-cx-065-strom/p/kej0g8bfh2/ud/cjxu/", "price": 472.05 }
+      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/kit-para-churrasco-com-6-pecas-e-maleta-nlkbc01-cx-065-strom/p/kej0g8bfh2/ud/cjxu/", "price": 472.05 },
+      { "label": "Mercado Livre", "url": "https://www.mercadolivre.com.br/kit-churrasco-tramontina-aco-inox-cabo-castanho-polywood/up/MLBU4866492281", "price": 218.87 }
     ]
   },
   {
@@ -40,7 +43,8 @@
     "description": "Porque batata frita de pool party também pode ser saudável (mentira, mas tudo bem).",
     "stores": [
       { "label": "Amazon", "url": "https://www.amazon.com.br/dp/B0CKBZ54BK", "price": 697.00 },
-      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/fritadeira-air-fryer-philco-10l-cesto-dual-zone-2000w-paf10a-127v/p/jg3hkf1d65/ep/efso/", "price": 723.35 }
+      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/fritadeira-air-fryer-philco-10l-cesto-dual-zone-2000w-paf10a-127v/p/jg3hkf1d65/ep/efso/", "price": 723.35 },
+      { "label": "Mercado Livre", "url": "https://www.mercadolivre.com.br/fritadeira-airfryer-serie-1000-duplo-cesto-71l-philips/p/MLB49537772", "price": 770.00 }
     ]
   },
   {
@@ -51,7 +55,8 @@
     "description": "Pra fazer aquele arroz com feijão de domingo com o estilo que o casamento merece.",
     "stores": [
       { "label": "Amazon", "url": "https://www.amazon.com.br/Tramontina-Alum%C3%ADnio-Revestimento-Antiaderente-Starflon/dp/B0CDR1SKHR", "price": 348.99 },
-      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/jogo-de-panelas-tramontina-turim-antiaderente-10-pecas/p/dekb0ah5k5/ud/cjpn/", "price": 282.90 }
+      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/jogo-de-panelas-tramontina-turim-antiaderente-10-pecas/p/dekb0ah5k5/ud/cjpn/", "price": 282.90 },
+      { "label": "Mercado Livre", "url": "https://produto.mercadolivre.com.br/MLB-3791281659-jogo-de-panelas-tramontina-turim-11-pecas-starflon-vermelha-_JM", "price": 379.99 }
     ]
   },
   {
@@ -62,7 +67,8 @@
     "description": "Pra música não parar nem na beira da piscina — e nem debaixo d'água, com sorte.",
     "stores": [
       { "label": "Amazon", "url": "https://www.amazon.com.br/Caixa-Bluetooth-JBL-Flip-Preta/dp/B09V7WS4PP", "price": 759.05 },
-      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/alto-falante-portatil-a-prova-dagua-flip6-preto-mg/p/cbjfhf19gh/au/esaf", "price": 799.99 }
+      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/alto-falante-portatil-a-prova-dagua-flip6-preto-mg/p/cbjfhf19gh/au/esaf", "price": 799.99 },
+      { "label": "Mercado Livre", "url": "https://www.mercadolivre.com.br/jbl-flip-6-caixa-bluetooth-azul-30w-ip67/up/MLBU5337928952", "price": 631.07 }
     ]
   },
   {
@@ -73,7 +79,8 @@
     "description": "Pra brindar com estilo depois da pool party, já em modo casados oficiais.",
     "stores": [
       { "label": "Amazon", "url": "https://www.amazon.com.br/Ta%C3%A7as-Bordeaux-Gastro-Cristal-Bohemia/dp/B07KDBZ8HF", "price": 123.40 },
-      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/kit-6-tacas-vinho-tinto-bordeaux-cristal-titanium-580ml-bohemia-crystal-bohemia/p/bd59949bj7/ud/tavi/", "price": 104.78 }
+      { "label": "Magazine Luiza", "url": "https://www.magazineluiza.com.br/kit-6-tacas-vinho-tinto-bordeaux-cristal-titanium-580ml-bohemia-crystal-bohemia/p/bd59949bj7/ud/tavi/", "price": 104.78 },
+      { "label": "Mercado Livre", "url": "https://www.mercadolivre.com.br/jogo-de-tacas-para-vinho-tinto-bohemia-gastro-em-cristal-650ml-kit-com-6/p/MLB65712289", "price": 110.00 }
     ]
   },
   {
@@ -84,7 +91,8 @@
     "description": "Pra dormir tão bem quanto a festa foi boa — noites de casados merecem um colchão à altura.",
     "stores": [
       { "label": "Amazon", "url": "https://www.amazon.com.br/dp/B0HLN4CZ5J", "price": 360.90 },
-      { "label": "Karsten (loja oficial)", "url": "https://www.karsten.com.br/jogo-de-cama-queen-200-fios-100-algodao-tom-rose-3556281/p", "price": 436.99 }
+      { "label": "Karsten (loja oficial)", "url": "https://www.karsten.com.br/jogo-de-cama-queen-200-fios-100-algodao-tom-rose-3556281/p", "price": 436.99 },
+      { "label": "Mercado Livre", "url": "https://www.mercadolivre.com.br/jogo-de-cama-queen-buddemeyer-cotton-essential-cor-azul/p/MLB61584867", "price": 269.90 }
     ]
   },
   {
