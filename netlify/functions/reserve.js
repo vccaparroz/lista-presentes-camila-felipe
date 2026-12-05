@@ -23,22 +23,19 @@ exports.handler = async (event) => {
     return { statusCode: 400, body: JSON.stringify({ error: "missing_fields" }) };
   }
 
-  const store = getStore(STORE_NAME);
+  const store = getStore({ name: STORE_NAME, consistency: "strong" });
 
-  // Checagem otimista: numa lista de casamento o volume de cliques simultâneos
-  // no mesmo item é baixíssimo, então um pequeno intervalo entre "ler" e "gravar"
-  // é um risco aceitável aqui (não é um checkout financeiro).
-  const existing = await store.get(id, { type: "json" });
-  if (existing) {
+  const record = { name, store: store_, reservedAt: new Date().toISOString() };
+  const { modified } = await store.setJSON(id, record, { onlyIfNew: true });
+
+  if (!modified) {
+    const existing = await store.get(id, { type: "json", consistency: "strong" });
     return {
       statusCode: 409,
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ error: "already_reserved", reservedBy: existing.name }),
+      body: JSON.stringify({ error: "already_reserved", reservedBy: existing ? existing.name : null }),
     };
   }
-
-  const record = { name, store: store_, reservedAt: new Date().toISOString() };
-  await store.setJSON(id, record);
 
   return {
     statusCode: 200,

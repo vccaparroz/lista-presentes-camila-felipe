@@ -129,7 +129,8 @@ function renderFilters() {
 
 function renderStatusBar() {
   const total = catalog.length;
-  const taken = Object.keys(reservations).length;
+  const catalogIds = new Set(catalog.map((g) => g.id));
+  const taken = Object.keys(reservations).filter((id) => catalogIds.has(id)).length;
   statusBar.textContent = `${taken} de ${total} presentes já têm um convidado especial ❤`;
 }
 
