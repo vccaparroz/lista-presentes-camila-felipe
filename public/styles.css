@@ -124,10 +124,12 @@ body {
   to   { opacity: 1; transform: translateY(0); }
 }
 
-.names { margin: 0; line-height: 1; }
+.names { margin: 0; line-height: 1.3; }
 .names .script {
   font-family: 'Great Vibes', cursive;
   font-size: 5rem;
+  line-height: 1.3;
+  padding-top: 0.15em;
   background: linear-gradient(180deg, var(--gold-bright), var(--gold-deep));
   -webkit-background-clip: text;
   background-clip: text;
