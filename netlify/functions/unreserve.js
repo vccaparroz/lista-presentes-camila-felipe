@@ -1,8 +1,9 @@
-const { getStore } = require("@netlify/blobs");
+const { connectLambda, getStore } = require("@netlify/blobs");
 
 const STORE_NAME = "reservas-presentes";
 
 exports.handler = async (event) => {
+  connectLambda(event);
   if (event.httpMethod !== "POST") {
     return { statusCode: 405, body: JSON.stringify({ error: "method_not_allowed" }) };
   }

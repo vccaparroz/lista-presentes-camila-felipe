@@ -1,8 +1,9 @@
-const { getStore } = require("@netlify/blobs");
+const { connectLambda, getStore } = require("@netlify/blobs");
 
 const STORE_NAME = "reservas-presentes";
 
-exports.handler = async () => {
+exports.handler = async (event) => {
+  connectLambda(event);
   const store = getStore(STORE_NAME);
   const { blobs } = await store.list();
 
