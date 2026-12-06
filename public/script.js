@@ -1,10 +1,13 @@
-const CATALOG_URL = "data/gifts.json";
-const API_LIST = "/.netlify/functions/gifts";
-const API_RESERVE = "/.netlify/functions/reserve";
-const API_UNRESERVE = "/.netlify/functions/unreserve";
+const CATALOG_URL = "data/pix-items.json";
+const API_LIST = "/.netlify/functions/list";
+const API_CONTRIBUTE = "/.netlify/functions/contribute";
+const API_ADMIN_DELETE = "/.netlify/functions/admin-delete";
+
+const PIX_PAYLOAD =
+  "00020126330014br.gov.bcb.pix0111472896658565204000053039865802BR5923CAMILA COLLADO CAPARROZ6009Sao Paulo62290525REC6B14D413979462834395576304D1A1";
 
 let catalog = [];
-let reservations = {}; // { giftId: { name, store, reservedAt } }
+let contributions = []; // [{id, itemId, itemName, name, contributedAt}]
 let activeCategory = "Todos";
 let currentGift = null;
 
@@ -96,23 +99,16 @@ async function loadCatalog() {
   catalog = await fetchJSON(CATALOG_URL);
 }
 
-async function loadReservations() {
+async function loadContributions() {
   try {
-    reservations = await fetchJSON(API_LIST);
+    contributions = await fetchJSON(API_LIST);
   } catch (e) {
-    // Função ainda não publicada (ex.: pré-visualização local) — segue sem reservas.
-    reservations = reservations || {};
+    contributions = contributions || [];
     if (!window.__warnedApi) {
-      console.warn("Não foi possível carregar reservas (normal em preview local sem Netlify Functions).", e);
+      console.warn("Não foi possível carregar os registros de Pix (normal em preview local sem Netlify Functions).", e);
       window.__warnedApi = true;
     }
   }
-}
-
-function bestStoreIndex(stores) {
-  let best = 0;
-  stores.forEach((s, i) => { if (s.price < stores[best].price) best = i; });
-  return best;
 }
 
 function renderFilters() {
@@ -128,10 +124,10 @@ function renderFilters() {
 }
 
 function renderStatusBar() {
-  const total = catalog.length;
-  const catalogIds = new Set(catalog.map((g) => g.id));
-  const taken = Object.keys(reservations).filter((id) => catalogIds.has(id)).length;
-  statusBar.textContent = `${taken} de ${total} presentes já têm um convidado especial ❤`;
+  const total = contributions.length;
+  statusBar.textContent = total > 0
+    ? `${total} Pix já chegaram com muito carinho ❤`
+    : `Seja o primeiro Pix da lista ❤`;
 }
 
 function renderGrid() {
@@ -139,51 +135,24 @@ function renderGrid() {
   const items = catalog.filter((g) => activeCategory === "Todos" || g.category === activeCategory);
 
   items.forEach((gift, i) => {
-    const reserved = reservations[gift.id];
     const card = document.createElement("div");
-    card.className = "card reveal" + (reserved ? " reserved" : "");
+    card.className = "card reveal";
     card.style.transitionDelay = `${(i % 3) * 0.08}s`;
-
-    const bestIdx = bestStoreIndex(gift.stores);
-
-    const storeListHtml = gift.stores
-      .map((s, i) => {
-        const isBest = i === bestIdx && gift.stores.length > 1;
-        const inner = `
-          <span class="store-label">${s.label}${isBest ? '<span class="store-best-badge">melhor preço</span>' : ""}</span>
-          <span class="store-price">${money(s.price)}</span>`;
-        return s.url && s.url !== "#"
-          ? `<a class="store-row${isBest ? " best" : ""}" href="${s.url}" target="_blank" rel="noopener">${inner}</a>`
-          : `<div class="store-row${isBest ? " best" : ""}">${inner}</div>`;
-      })
-      .join("");
 
     card.innerHTML = `
       <div class="card-icon">${gift.icon || "🎁"}</div>
       <div class="card-category">${gift.category}</div>
       <h3 class="card-name">${gift.name}</h3>
-      <p class="card-desc">${gift.description}</p>
-      <div class="store-list">${storeListHtml}</div>
-      ${
-        reserved
-          ? `<div class="reserved-ribbon">Presente já escolhido por<br><strong>${escapeHtml(reserved.name)}</strong> ❤ Obrigado!</div>`
-          : `<button class="btn-primary" data-id="${gift.id}">Quero presentear 🎁</button>`
-      }
+      <p class="card-desc">${gift.joke}</p>
+      <p class="card-value">a partir de <strong>${money(gift.value)}</strong></p>
+      <button class="btn-primary" data-id="${gift.id}">Quero dar de Pix 💸</button>
     `;
 
-    if (!reserved) {
-      card.querySelector(".btn-primary").addEventListener("click", () => openReserveModal(gift));
-    }
+    card.querySelector(".btn-primary").addEventListener("click", () => openReserveModal(gift));
     grid.appendChild(card);
   });
 
   observeReveals(grid);
-}
-
-function escapeHtml(str) {
-  const d = document.createElement("div");
-  d.textContent = str;
-  return d.innerHTML;
 }
 
 function render() {
@@ -192,28 +161,38 @@ function render() {
   renderGrid();
 }
 
-/* ---------- Reserve modal ---------- */
+function escapeHtml(str) {
+  const d = document.createElement("div");
+  d.textContent = str == null ? "" : str;
+  return d.innerHTML;
+}
+
+function renderAdminOptions() {
+  adminGiftSelect.innerHTML = contributions.length
+    ? contributions
+        .map((r) => {
+          const when = new Date(r.contributedAt).toLocaleString("pt-BR");
+          return `<option value="${r.id}">${escapeHtml(r.itemName)} — ${escapeHtml(r.name) || "anônimo"} (${when})</option>`;
+        })
+        .join("")
+    : `<option value="">Nenhum registro ainda</option>`;
+}
+
+/* ---------- Pix modal ---------- */
 const reserveModal = document.getElementById("reserveModal");
 const modalGiftName = document.getElementById("modalGiftName");
-const modalStores = document.getElementById("modalStores");
+const modalGiftJoke = document.getElementById("modalGiftJoke");
+const modalGiftValue = document.getElementById("modalGiftValue");
 const guestNameInput = document.getElementById("guestName");
 const modalError = document.getElementById("modalError");
 
 function openReserveModal(gift) {
   currentGift = gift;
   modalGiftName.textContent = gift.name;
+  modalGiftJoke.textContent = gift.joke;
+  modalGiftValue.textContent = `Sugestão de valor: ${money(gift.value)} (mas qualquer valor vale, viu?)`;
   guestNameInput.value = "";
   modalError.hidden = true;
-
-  const bestIdx = bestStoreIndex(gift.stores);
-  modalStores.innerHTML = gift.stores
-    .map((s, i) => `
-      <label class="store-option${i === bestIdx && gift.stores.length > 1 ? " best" : ""}">
-        <input type="radio" name="storeChoice" value="${i}" ${i === bestIdx ? "checked" : ""}>
-        ${s.label} — ${money(s.price)} ${i === bestIdx && gift.stores.length > 1 ? "⭐" : ""}
-      </label>
-    `)
-    .join("");
 
   openModal(reserveModal);
   guestNameInput.focus();
@@ -222,35 +201,31 @@ function openReserveModal(gift) {
 document.getElementById("closeReserve").onclick = () => closeModal(reserveModal);
 reserveModal.addEventListener("click", (e) => { if (e.target === reserveModal) closeModal(reserveModal); });
 
+document.getElementById("copyPixCode").onclick = async () => {
+  try {
+    await navigator.clipboard.writeText(PIX_PAYLOAD);
+    showToast("Código Pix copiado! Cola no app do seu banco 💳");
+  } catch (e) {
+    showToast("Não deu pra copiar automaticamente — selecione o código manualmente.");
+  }
+};
+
 document.getElementById("confirmReserve").onclick = async () => {
   const name = guestNameInput.value.trim();
   modalError.hidden = true;
-  if (!name) {
-    modalError.textContent = "Por favor, digite seu nome.";
-    modalError.hidden = false;
-    return;
-  }
-  const chosen = modalStores.querySelector("input[name=storeChoice]:checked");
-  const storeLabel = chosen ? currentGift.stores[Number(chosen.value)].label : null;
 
   try {
-    const res = await fetchJSON(API_RESERVE, {
+    await fetchJSON(API_CONTRIBUTE, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ id: currentGift.id, name, store: storeLabel }),
+      body: JSON.stringify({ itemId: currentGift.id, itemName: currentGift.name, name }),
     });
-    reservations[currentGift.id] = res.record;
+    await loadContributions();
     closeModal(reserveModal);
     render();
-    showToast("Presente reservado! Obrigado, " + name + " ❤");
+    showToast(name ? `Muito obrigado, ${name}! ❤` : "Muito obrigado! ❤");
   } catch (e) {
-    if (e.status === 409) {
-      modalError.textContent = "Ops! Alguém acabou de reservar este presente. Escolha outro ♡";
-      await loadReservations();
-      render();
-    } else {
-      modalError.textContent = "Não foi possível confirmar agora. Tente novamente em instantes.";
-    }
+    modalError.textContent = "Não foi possível confirmar agora. Tente novamente em instantes.";
     modalError.hidden = false;
   }
 };
@@ -264,16 +239,7 @@ const adminSuccess = document.getElementById("adminSuccess");
 document.getElementById("openAdmin").onclick = () => {
   adminError.hidden = true;
   adminSuccess.hidden = true;
-  const reservedIds = Object.keys(reservations);
-  adminGiftSelect.innerHTML = reservedIds.length
-    ? reservedIds
-        .map((id) => {
-          const g = catalog.find((c) => c.id === id);
-          const r = reservations[id];
-          return `<option value="${id}">${g ? g.name : id} — ${r.name}</option>`;
-        })
-        .join("")
-    : `<option value="">Nenhum presente reservado ainda</option>`;
+  renderAdminOptions();
   document.getElementById("adminPassword").value = "";
   openModal(adminModal);
 };
@@ -285,21 +251,22 @@ document.getElementById("confirmUnreserve").onclick = async () => {
   const password = document.getElementById("adminPassword").value;
   adminError.hidden = true;
   adminSuccess.hidden = true;
-  if (!id) { adminError.textContent = "Selecione um presente."; adminError.hidden = false; return; }
+  if (!id) { adminError.textContent = "Selecione um registro."; adminError.hidden = false; return; }
   if (!password) { adminError.textContent = "Digite a senha."; adminError.hidden = false; return; }
 
   try {
-    await fetchJSON(API_UNRESERVE, {
+    await fetchJSON(API_ADMIN_DELETE, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ id, password }),
     });
-    delete reservations[id];
-    adminSuccess.textContent = "Reserva cancelada com sucesso.";
+    await loadContributions();
+    renderAdminOptions();
+    adminSuccess.textContent = "Registro removido com sucesso.";
     adminSuccess.hidden = false;
     render();
   } catch (e) {
-    adminError.textContent = e.status === 401 ? "Senha incorreta." : "Não foi possível cancelar agora.";
+    adminError.textContent = e.status === 401 ? "Senha incorreta." : "Não foi possível remover agora.";
     adminError.hidden = false;
   }
 };
@@ -307,7 +274,7 @@ document.getElementById("confirmUnreserve").onclick = async () => {
 /* ---------- Init ---------- */
 (async function init() {
   await loadCatalog();
-  await loadReservations();
+  await loadContributions();
   render();
   observeReveals();
 })();

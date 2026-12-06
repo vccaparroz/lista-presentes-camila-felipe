@@ -1,6 +1,6 @@
 const { connectLambda, getStore } = require("@netlify/blobs");
 
-const STORE_NAME = "reservas-presentes";
+const STORE_NAME = "contribuicoes-pix";
 
 exports.handler = async (event) => {
   connectLambda(event);

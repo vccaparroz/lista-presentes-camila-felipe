@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Felipe &amp; Camila — Lista de Presentes</title>
-<meta name="description" content="Lista de presentes de casamento de Felipe & Camila — 30/01/2027">
+<meta name="description" content="Lista de presentes (fictícios) de Felipe & Camila — todos revertem em Pix pra lua de mel. 30/01/2027">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -21,7 +21,7 @@
   <div class="hero-scrim" aria-hidden="true"></div>
   <div class="hero-content">
     <h1 class="names"><span class="script">Felipe</span><span class="amp">&amp;</span><span class="script">Camila</span></h1>
-    <p class="hero-tagline">Vamos casar — e antes da festa, um pedido: nos ajudem a montar a nossa nova casa.</p>
+    <p class="hero-tagline">Vamos casar — e mudamos de ideia sobre os presentes. Spoiler no final da página 👇</p>
     <a href="#lista" class="scroll-cue" aria-label="Rolar até a lista de presentes">
       <span></span>
     </a>
@@ -47,13 +47,13 @@
 
 <main>
   <section class="intro reveal" id="lista">
-    <h2>Lista de Presentes</h2>
-    <p>Chega de adivinhar o que a gente precisa (ou de ganhar o terceiro jogo de taças igual). Escolha um presente, veja onde sai mais barato e deixe seu nome — ele some da lista na hora, pra ninguém repetir sem querer.</p>
+    <h2>A Lista de Presentes (Meio) Fictícia</h2>
+    <p>Mudamos de ideia: resolvemos pular a parte de carregar caixa de air fryer no Uber. Aqui embaixo tem uma lista enorme de "presentes" — geladeira, sofá, até uma TV de 65'' — mas nenhum deles vai realmente chegar na nossa casa. Escolha um, faça um Pix pra noiva no valor que quiser, e deixe seu nome se quiser que ela saiba quem foi o anjo da guarda da air fryer. Na prática, cada Pix vira uma cotinha camarada pra nossa lua de mel.</p>
 
     <div class="howto">
-      <div class="howto-step"><span class="step-n">1</span>Escolha um presente</div>
-      <div class="howto-step"><span class="step-n">2</span>Compare o preço nas lojas</div>
-      <div class="howto-step"><span class="step-n">3</span>Compre e deixe seu nome</div>
+      <div class="howto-step"><span class="step-n">1</span>Escolha um "presente"</div>
+      <div class="howto-step"><span class="step-n">2</span>Faça o Pix (QR ou copia e cola)</div>
+      <div class="howto-step"><span class="step-n">3</span>Deixe seu nome, se quiser</div>
     </div>
   </section>
 
@@ -72,17 +72,25 @@
   <button class="admin-link" id="openAdmin" type="button">Área dos noivos</button>
 </footer>
 
-<!-- Modal: reservar presente -->
+<!-- Modal: fazer Pix -->
 <div class="modal-overlay" id="reserveModal" hidden>
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reserveTitle">
     <button class="modal-close" id="closeReserve" type="button" aria-label="Fechar">&times;</button>
-    <h3 id="reserveTitle">Reservar presente</h3>
+    <h3 id="reserveTitle">Vai de Pix! 💸</h3>
     <p class="modal-gift-name" id="modalGiftName"></p>
-    <div id="modalStores" class="modal-stores"></div>
-    <label class="field-label" for="guestName">Seu nome</label>
-    <input class="field-input" id="guestName" type="text" maxlength="60" placeholder="Como você quer aparecer na lista">
-    <p class="modal-hint">Depois de confirmar, este presente fica reservado para você e desaparece das opções dos outros convidados.</p>
-    <button class="btn-primary" id="confirmReserve" type="button">Confirmar presente 🎁</button>
+    <p class="modal-joke" id="modalGiftJoke"></p>
+    <p class="modal-suggested" id="modalGiftValue"></p>
+
+    <div class="pix-box">
+      <img src="images/pix-qr.png" alt="QR Code Pix de Camila" class="pix-qr">
+      <button class="btn-secondary" id="copyPixCode" type="button">Copiar código Pix (copia e cola)</button>
+      <p class="pix-key-hint">Chave Pix (CPF): <strong>472.896.658-56</strong> — Camila Collado Caparroz</p>
+    </div>
+
+    <label class="field-label" for="guestName">Seu nome (opcional)</label>
+    <input class="field-input" id="guestName" type="text" maxlength="60" placeholder="Pra Camila saber quem mandou ❤">
+    <p class="modal-hint">Depois de fazer o Pix, clica aqui embaixo só pra gente saber que esse presente (fictício) já tem um dono — mesmo item pode ser escolhido por mais gente, sem problema!</p>
+    <button class="btn-primary" id="confirmReserve" type="button">Já fiz o Pix 💌</button>
     <p class="modal-error" id="modalError" hidden></p>
   </div>
 </div>
@@ -92,12 +100,12 @@
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
     <button class="modal-close" id="closeAdmin" type="button" aria-label="Fechar">&times;</button>
     <h3 id="adminTitle">Área dos noivos</h3>
-    <p class="modal-hint">Alguém reservou errado? Cancele a reserva de um item aqui.</p>
-    <label class="field-label" for="adminGiftSelect">Presente</label>
+    <p class="modal-hint">Lista de quem já avisou que fez Pix. Pra remover um registro de teste ou duplicado, selecione e confirme com a senha.</p>
+    <label class="field-label" for="adminGiftSelect">Registro</label>
     <select class="field-input" id="adminGiftSelect"></select>
     <label class="field-label" for="adminPassword">Senha</label>
     <input class="field-input" id="adminPassword" type="password" placeholder="••••••••">
-    <button class="btn-primary" id="confirmUnreserve" type="button">Cancelar reserva</button>
+    <button class="btn-primary" id="confirmUnreserve" type="button">Remover registro</button>
     <p class="modal-error" id="adminError" hidden></p>
     <p class="modal-success" id="adminSuccess" hidden></p>
   </div>
