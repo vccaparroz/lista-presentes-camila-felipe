@@ -129,7 +129,7 @@ body {
   font-family: 'Great Vibes', cursive;
   font-size: 5rem;
   line-height: 1.3;
-  padding-top: 0.15em;
+  padding: 0.15em 0.16em 0.1em 0.08em;
   background: linear-gradient(180deg, #fff6e4, var(--gold-bright));
   -webkit-background-clip: text;
   background-clip: text;

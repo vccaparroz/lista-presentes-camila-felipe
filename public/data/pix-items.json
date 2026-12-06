@@ -1,42 +1,322 @@
 [
-  { "id": "geladeira", "name": "Geladeira Side by Side", "icon": "🧊", "category": "Eletrônicos", "joke": "Pra guardar o preparo de 50 marmitas que juramos fazer todo domingo (e nunca fazemos).", "value": 2800 },
-  { "id": "fogao", "name": "Fogão 5 Bocas", "icon": "🔥", "category": "Cozinha", "joke": "Pra parecer que sabemos cozinhar mais do que miojo.", "value": 1800 },
-  { "id": "sofa", "name": "Sofá Retrátil 3 Lugares", "icon": "🛋️", "category": "Sala", "joke": "Pra brigar por quem fica com o lado reclinável.", "value": 2200 },
-  { "id": "tv", "name": "Smart TV 65\"", "icon": "📺", "category": "Eletrônicos", "joke": "Pra assistir uma série nova e desistir no episódio 2, juntos.", "value": 2500 },
-  { "id": "maquina-lavar", "name": "Máquina de Lavar 12kg", "icon": "🧺", "category": "Eletrônicos", "joke": "Pra nossa primeira grande discussão de casados: quem separa a roupa.", "value": 1900 },
-  { "id": "microondas", "name": "Micro-ondas", "icon": "🍲", "category": "Cozinha", "joke": "Pra esquentar o rango de ontem com toda a elegância.", "value": 450 },
-  { "id": "aspirador-robo", "name": "Aspirador Robô", "icon": "🤖", "category": "Eletrônicos", "joke": "Pra limpar a casa enquanto a gente finge que também ia limpar.", "value": 1200 },
-  { "id": "cafeteira", "name": "Cafeteira Expresso", "icon": "☕", "category": "Cozinha", "joke": "Pra fingir que viramos um casal sofisticado antes das 7h da manhã.", "value": 600 },
-  { "id": "liquidificador", "name": "Liquidificador Potente", "icon": "🥤", "category": "Cozinha", "joke": "Pra vitamina de domingo e o suco de terça que a gente nunca faz.", "value": 300 },
-  { "id": "facas", "name": "Jogo de Facas Profissional", "icon": "🔪", "category": "Cozinha", "joke": "Pra Felipe se sentir chef enquanto Camila já pediu o delivery.", "value": 350 },
-  { "id": "panela-pressao", "name": "Panela de Pressão Elétrica", "icon": "🍛", "category": "Cozinha", "joke": "Pra feijão pronto em 20 minutos nos dias de preguiça (quase todos).", "value": 400 },
-  { "id": "churrasqueira", "name": "Churrasqueira a Gás", "icon": "🍖", "category": "Área Gourmet", "joke": "Pra Felipe assumir o posto de 'mestre do churrasco' oficialmente.", "value": 1500 },
-  { "id": "frigobar", "name": "Frigobar pra Área Externa", "icon": "🧃", "category": "Área Gourmet", "joke": "Pra cerveja gelada sempre à mão na hora do som.", "value": 900 },
-  { "id": "rede", "name": "Rede de Descanso", "icon": "🌴", "category": "Área Gourmet", "joke": "Pra sonhar que moramos numa praia e não em São Matheus.", "value": 350 },
-  { "id": "puff", "name": "Puff Grande pra Sala", "icon": "🪑", "category": "Sala", "joke": "Pra visita ter onde sentar — o sofá já é nosso território.", "value": 280 },
-  { "id": "mesa-jantar", "name": "Mesa de Jantar 6 Lugares", "icon": "🍽️", "category": "Sala", "joke": "Pra receber a família achando que a gente cozinha bem de verdade.", "value": 2000 },
-  { "id": "cadeiras-jantar", "name": "Jogo de Cadeiras de Jantar", "icon": "💺", "category": "Sala", "joke": "Pra ninguém mais comer em pé na bancada da cozinha.", "value": 900 },
-  { "id": "estante", "name": "Estante pra Sala", "icon": "📚", "category": "Sala", "joke": "Pra guardar o livro que a gente jura que vai ler esse ano.", "value": 700 },
-  { "id": "tapete-sala", "name": "Tapete Grande pra Sala", "icon": "🧶", "category": "Sala", "joke": "Pra disfarçar o chão que a gente nunca lava direito.", "value": 400 },
-  { "id": "luminaria", "name": "Luminária de Piso", "icon": "💡", "category": "Sala", "joke": "Pra clima de jantar romântico nos dias em que a preguiça venceu o passeio.", "value": 320 },
-  { "id": "cama-box", "name": "Cama Box Casal", "icon": "🛏️", "category": "Quarto", "joke": "Pra noite de sono que casado também merece (às vezes).", "value": 2600 },
-  { "id": "guarda-roupa", "name": "Guarda-roupa Casal", "icon": "👗", "category": "Quarto", "joke": "Pra roupa da Camila. E um cantinho pro Felipe, prometido.", "value": 2400 },
-  { "id": "ar-condicionado", "name": "Ar-condicionado Split", "icon": "❄️", "category": "Eletrônicos", "joke": "Pra sobreviver ao verão de São Paulo sem brigar por causa do ventilador.", "value": 2200 },
-  { "id": "comoda", "name": "Cômoda com Espelho", "icon": "🪞", "category": "Quarto", "joke": "Pra Camila se arrumar enquanto Felipe pergunta 'já tá pronta?' da porta.", "value": 1100 },
-  { "id": "toalhas-praia", "name": "Jogo de Toalhas de Praia", "icon": "🏖️", "category": "Lua de Mel", "joke": "Pra lua de mel, porque essa aqui é sério mesmo.", "value": 250 },
-  { "id": "mala-viagem", "name": "Mala de Viagem Grande", "icon": "🧳", "category": "Lua de Mel", "joke": "Pra Camila levar 'só o essencial' — uns 10kg a mais que o Felipe.", "value": 500 },
-  { "id": "camera-instantanea", "name": "Câmera Instantânea", "icon": "📸", "category": "Lua de Mel", "joke": "Pra registrar os momentos bons — e os em que alguém errou o caminho no GPS.", "value": 450 },
-  { "id": "caixa-som", "name": "Caixa de Som pra Festa", "icon": "🔊", "category": "Área Gourmet", "joke": "Pra playlist do casamento continuar depois que o DJ for embora.", "value": 800 },
-  { "id": "tacas-vinho", "name": "Jogo de Taças de Vinho", "icon": "🍷", "category": "Área Gourmet", "joke": "Pra brindar juntos — mesmo que às vezes seja só com suco de uva.", "value": 220 },
-  { "id": "adega", "name": "Adega Climatizada", "icon": "🍾", "category": "Área Gourmet", "joke": "Pra garrafa que a gente ganha de presente e nunca sabe quando abrir.", "value": 1300 },
-  { "id": "kit-churrasco", "name": "Kit Churrasco Completo", "icon": "🍢", "category": "Área Gourmet", "joke": "Pra Felipe parar de pedir faca emprestada pro vizinho.", "value": 380 },
-  { "id": "panelas", "name": "Jogo de Panelas Antiaderente", "icon": "🍳", "category": "Cozinha", "joke": "Pra panela que gruda virar assunto do passado.", "value": 650 },
-  { "id": "jogo-cama", "name": "Jogo de Cama Casal", "icon": "🛌", "category": "Quarto", "joke": "Pra noite de sono bonita, já que a de beleza ninguém garante.", "value": 320 },
-  { "id": "edredom", "name": "Edredom Casal", "icon": "🌙", "category": "Quarto", "joke": "Pra disputa de cobertor ter, pelo menos, um edredom decente no meio.", "value": 280 },
-  { "id": "toalhas-banho", "name": "Jogo de Toalhas de Banho", "icon": "🛁", "category": "Banheiro", "joke": "Pra banheiro parar de parecer de república.", "value": 230 },
-  { "id": "espelho-corpo", "name": "Espelho de Corpo Inteiro", "icon": "🪟", "category": "Quarto", "joke": "Pra Camila se olhar de corpo inteiro — e Felipe fingir que não se importa com a demora.", "value": 400 },
-  { "id": "air-fryer", "name": "Air Fryer", "icon": "🍟", "category": "Cozinha", "joke": "Pra Felipe achar que virou nutricionista da noite pro dia.", "value": 500 },
-  { "id": "xicaras", "name": "Jogo de Xícaras de Café", "icon": "🍵", "category": "Cozinha", "joke": "Pra aquele cafezinho da tarde, com um pouco mais de classe.", "value": 200 },
-  { "id": "utensilios-madeira", "name": "Utensílios de Madeira pra Cozinha", "icon": "🥄", "category": "Cozinha", "joke": "Pra bancada parecer de Pinterest — pelos primeiros três meses, pelo menos.", "value": 200 },
-  { "id": "lua-de-mel-extra", "name": "Cota Extra pra Lua de Mel", "icon": "✈️", "category": "Lua de Mel", "joke": "Qualquer valor ajuda a gente a comer bem melhor que miojo na viagem.", "value": 300 }
+  {
+    "id": "geladeira",
+    "name": "Geladeira Side by Side",
+    "icon": "🧊",
+    "category": "Eletrônicos",
+    "joke": "Pra guardar o preparo de 50 marmitas que juramos fazer todo domingo (e nunca fazemos).",
+    "value": 300
+  },
+  {
+    "id": "fogao",
+    "name": "Fogão 5 Bocas",
+    "icon": "🔥",
+    "category": "Cozinha",
+    "joke": "Pra parecer que sabemos cozinhar mais do que miojo.",
+    "value": 300
+  },
+  {
+    "id": "sofa",
+    "name": "Sofá Retrátil 3 Lugares",
+    "icon": "🛋️",
+    "category": "Sala",
+    "joke": "Pra brigar por quem fica com o lado reclinável.",
+    "value": 300
+  },
+  {
+    "id": "tv",
+    "name": "Smart TV 65\"",
+    "icon": "📺",
+    "category": "Eletrônicos",
+    "joke": "Pra assistir uma série nova e desistir no episódio 2, juntos.",
+    "value": 300
+  },
+  {
+    "id": "maquina-lavar",
+    "name": "Máquina de Lavar 12kg",
+    "icon": "🧺",
+    "category": "Eletrônicos",
+    "joke": "Pra nossa primeira grande discussão de casados: quem separa a roupa.",
+    "value": 280
+  },
+  {
+    "id": "microondas",
+    "name": "Micro-ondas",
+    "icon": "🍲",
+    "category": "Cozinha",
+    "joke": "Pra esquentar o rango de ontem com toda a elegância.",
+    "value": 220
+  },
+  {
+    "id": "aspirador-robo",
+    "name": "Aspirador Robô",
+    "icon": "🤖",
+    "category": "Eletrônicos",
+    "joke": "Pra limpar a casa enquanto a gente finge que também ia limpar.",
+    "value": 280
+  },
+  {
+    "id": "cafeteira",
+    "name": "Cafeteira Expresso",
+    "icon": "☕",
+    "category": "Cozinha",
+    "joke": "Pra fingir que viramos um casal sofisticado antes das 7h da manhã.",
+    "value": 250
+  },
+  {
+    "id": "liquidificador",
+    "name": "Liquidificador Potente",
+    "icon": "🥤",
+    "category": "Cozinha",
+    "joke": "Pra vitamina de domingo e o suco de terça que a gente nunca faz.",
+    "value": 200
+  },
+  {
+    "id": "facas",
+    "name": "Jogo de Facas Profissional",
+    "icon": "🔪",
+    "category": "Cozinha",
+    "joke": "Pra Felipe se sentir chef enquanto Camila já pediu o delivery.",
+    "value": 220
+  },
+  {
+    "id": "panela-pressao",
+    "name": "Panela de Pressão Elétrica",
+    "icon": "🍛",
+    "category": "Cozinha",
+    "joke": "Pra feijão pronto em 20 minutos nos dias de preguiça (quase todos).",
+    "value": 220
+  },
+  {
+    "id": "churrasqueira",
+    "name": "Churrasqueira a Gás",
+    "icon": "🍖",
+    "category": "Área Gourmet",
+    "joke": "Pra Felipe assumir o posto de 'mestre do churrasco' oficialmente.",
+    "value": 280
+  },
+  {
+    "id": "frigobar",
+    "name": "Frigobar pra Área Externa",
+    "icon": "🧃",
+    "category": "Área Gourmet",
+    "joke": "Pra cerveja gelada sempre à mão na hora do som.",
+    "value": 250
+  },
+  {
+    "id": "rede",
+    "name": "Rede de Descanso",
+    "icon": "🌴",
+    "category": "Área Gourmet",
+    "joke": "Pra sonhar que moramos numa praia e não em São Matheus.",
+    "value": 220
+  },
+  {
+    "id": "puff",
+    "name": "Puff Grande pra Sala",
+    "icon": "🪑",
+    "category": "Sala",
+    "joke": "Pra visita ter onde sentar — o sofá já é nosso território.",
+    "value": 200
+  },
+  {
+    "id": "mesa-jantar",
+    "name": "Mesa de Jantar 6 Lugares",
+    "icon": "🍽️",
+    "category": "Sala",
+    "joke": "Pra receber a família achando que a gente cozinha bem de verdade.",
+    "value": 300
+  },
+  {
+    "id": "cadeiras-jantar",
+    "name": "Jogo de Cadeiras de Jantar",
+    "icon": "💺",
+    "category": "Sala",
+    "joke": "Pra ninguém mais comer em pé na bancada da cozinha.",
+    "value": 250
+  },
+  {
+    "id": "estante",
+    "name": "Estante pra Sala",
+    "icon": "📚",
+    "category": "Sala",
+    "joke": "Pra guardar o livro que a gente jura que vai ler esse ano.",
+    "value": 250
+  },
+  {
+    "id": "tapete-sala",
+    "name": "Tapete Grande pra Sala",
+    "icon": "🧶",
+    "category": "Sala",
+    "joke": "Pra disfarçar o chão que a gente nunca lava direito.",
+    "value": 220
+  },
+  {
+    "id": "luminaria",
+    "name": "Luminária de Piso",
+    "icon": "💡",
+    "category": "Sala",
+    "joke": "Pra clima de jantar romântico nos dias em que a preguiça venceu o passeio.",
+    "value": 200
+  },
+  {
+    "id": "cama-box",
+    "name": "Cama Box Casal",
+    "icon": "🛏️",
+    "category": "Quarto",
+    "joke": "Pra noite de sono que casado também merece (às vezes).",
+    "value": 300
+  },
+  {
+    "id": "guarda-roupa",
+    "name": "Guarda-roupa Casal",
+    "icon": "👗",
+    "category": "Quarto",
+    "joke": "Pra roupa da Camila. E um cantinho pro Felipe, prometido.",
+    "value": 300
+  },
+  {
+    "id": "ar-condicionado",
+    "name": "Ar-condicionado Split",
+    "icon": "❄️",
+    "category": "Eletrônicos",
+    "joke": "Pra sobreviver ao verão de São Paulo sem brigar por causa do ventilador.",
+    "value": 300
+  },
+  {
+    "id": "comoda",
+    "name": "Cômoda com Espelho",
+    "icon": "🪞",
+    "category": "Quarto",
+    "joke": "Pra Camila se arrumar enquanto Felipe pergunta 'já tá pronta?' da porta.",
+    "value": 280
+  },
+  {
+    "id": "toalhas-praia",
+    "name": "Jogo de Toalhas de Praia",
+    "icon": "🏖️",
+    "category": "Lua de Mel",
+    "joke": "Pra lua de mel, porque essa aqui é sério mesmo.",
+    "value": 200
+  },
+  {
+    "id": "mala-viagem",
+    "name": "Mala de Viagem Grande",
+    "icon": "🧳",
+    "category": "Lua de Mel",
+    "joke": "Pra Camila levar 'só o essencial' — uns 10kg a mais que o Felipe.",
+    "value": 250
+  },
+  {
+    "id": "camera-instantanea",
+    "name": "Câmera Instantânea",
+    "icon": "📸",
+    "category": "Lua de Mel",
+    "joke": "Pra registrar os momentos bons — e os em que alguém errou o caminho no GPS.",
+    "value": 250
+  },
+  {
+    "id": "caixa-som",
+    "name": "Caixa de Som pra Festa",
+    "icon": "🔊",
+    "category": "Área Gourmet",
+    "joke": "Pra playlist do casamento continuar depois que o DJ for embora.",
+    "value": 250
+  },
+  {
+    "id": "tacas-vinho",
+    "name": "Jogo de Taças de Vinho",
+    "icon": "🍷",
+    "category": "Área Gourmet",
+    "joke": "Pra brindar juntos — mesmo que às vezes seja só com suco de uva.",
+    "value": 200
+  },
+  {
+    "id": "adega",
+    "name": "Adega Climatizada",
+    "icon": "🍾",
+    "category": "Área Gourmet",
+    "joke": "Pra garrafa que a gente ganha de presente e nunca sabe quando abrir.",
+    "value": 280
+  },
+  {
+    "id": "kit-churrasco",
+    "name": "Kit Churrasco Completo",
+    "icon": "🍢",
+    "category": "Área Gourmet",
+    "joke": "Pra Felipe parar de pedir faca emprestada pro vizinho.",
+    "value": 220
+  },
+  {
+    "id": "panelas",
+    "name": "Jogo de Panelas Antiaderente",
+    "icon": "🍳",
+    "category": "Cozinha",
+    "joke": "Pra panela que gruda virar assunto do passado.",
+    "value": 220
+  },
+  {
+    "id": "jogo-cama",
+    "name": "Jogo de Cama Casal",
+    "icon": "🛌",
+    "category": "Quarto",
+    "joke": "Pra noite de sono bonita, já que a de beleza ninguém garante.",
+    "value": 220
+  },
+  {
+    "id": "edredom",
+    "name": "Edredom Casal",
+    "icon": "🌙",
+    "category": "Quarto",
+    "joke": "Pra disputa de cobertor ter, pelo menos, um edredom decente no meio.",
+    "value": 200
+  },
+  {
+    "id": "toalhas-banho",
+    "name": "Jogo de Toalhas de Banho",
+    "icon": "🛁",
+    "category": "Banheiro",
+    "joke": "Pra banheiro parar de parecer de república.",
+    "value": 200
+  },
+  {
+    "id": "espelho-corpo",
+    "name": "Espelho de Corpo Inteiro",
+    "icon": "🪟",
+    "category": "Quarto",
+    "joke": "Pra Camila se olhar de corpo inteiro — e Felipe fingir que não se importa com a demora.",
+    "value": 220
+  },
+  {
+    "id": "air-fryer",
+    "name": "Air Fryer",
+    "icon": "🍟",
+    "category": "Cozinha",
+    "joke": "Pra Felipe achar que virou nutricionista da noite pro dia.",
+    "value": 250
+  },
+  {
+    "id": "xicaras",
+    "name": "Jogo de Xícaras de Café",
+    "icon": "🍵",
+    "category": "Cozinha",
+    "joke": "Pra aquele cafezinho da tarde, com um pouco mais de classe.",
+    "value": 200
+  },
+  {
+    "id": "utensilios-madeira",
+    "name": "Utensílios de Madeira pra Cozinha",
+    "icon": "🥄",
+    "category": "Cozinha",
+    "joke": "Pra bancada parecer de Pinterest — pelos primeiros três meses, pelo menos.",
+    "value": 200
+  },
+  {
+    "id": "lua-de-mel-extra",
+    "name": "Cota Extra pra Lua de Mel",
+    "icon": "✈️",
+    "category": "Lua de Mel",
+    "joke": "Qualquer valor ajuda a gente a comer bem melhor que miojo na viagem.",
+    "value": 220
+  }
 ]
